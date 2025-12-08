@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧑‍💻 I’m currently working on<br><br>Building full-stack web projects and exploring new tech stacks.<br><br>🤝 I’m looking to collaborate on<br><br>Open-source projects and anything fun to build together!<br><br>🌱 I’m currently learning<br><br>Web3 and how blockchain connects with real-world apps.<br><br>💬 Ask me about<br><br>Anything tech — I’ll try to help 😄<br>Also... gym stuff hahaha 💪<br><br>⚡ Fun fact<br><br>I can spend hours coding or lifting — depends on what’s crashing first 😅
+🧑‍💻 I’m currently working on<br><br>Building full-stack web projects and exploring new tech stacks.<br><img src="./assets/9070324cdfc07c68d60eed0c39e77573.gif" align="right" padding-left="50px" width="500"/><br>🤝 I’m looking to collaborate on<br><br>Open-source projects and anything fun to build together!<br><br>🌱 I’m currently learning<br><br>Web3 and how blockchain connects with real-world apps.<br><br>💬 Ask me about<br><br>Anything tech — I’ll try to help 😄<br>Also... gym stuff hahaha 💪<br><br>⚡ Fun fact<br><br>I can spend hours coding or lifting — depends on what’s crashing first 😅
 
 
 ## 🌐 Socials:
